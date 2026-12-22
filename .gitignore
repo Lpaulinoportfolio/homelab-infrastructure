@@ -1,0 +1,25 @@
+# Defensive defaults; the repository should contain curated documentation only.
+.env
+.env.*
+*.log
+*.sql
+*.dump
+*.bak
+*.key
+*.pem
+*.pfx
+*.kdbx
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.sqlite*
+*.db
+docker-compose*.yml
+docker-compose*.yaml
+compose*.yml
+compose*.yaml
+private/
+raw-audit/
+backups/
+secrets/
