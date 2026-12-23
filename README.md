@@ -6,6 +6,8 @@ I maintain a Windows-based home lab that combines containerized services, local 
 
 **Baseline:** December 22, 2026 · Read-only audit · Personal learning environment
 
+**Key findings:** Separate container network memberships and health-conditioned startup dependencies are documented. The most important next step is proving recovery through an isolated restore, followed by startup reliability and service-level checks.
+
 > This is a documentation-first portfolio, not a deployable stack. Findings reflect one inspection date, not continuous availability or an enterprise certification. No credentials, addresses, internal endpoints or production configuration are included.
 
 ## Environment at a glance
@@ -79,4 +81,4 @@ All three are planned follow-up items; completion will be documented only after 
 
 This lab supports my cybersecurity and digital forensics studies and my transition toward IT support, networking and systems administration. Its purpose is to demonstrate practical, reproducible troubleshooting and clear technical documentation.
 
-[LinkedIn](https://www.linkedin.com/in/luis-paulino-834b0220b/)
+[LinkedIn](https://www.linkedin.com/in/luispaulinoit/)
